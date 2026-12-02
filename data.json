@@ -4,15 +4,16 @@
     "tagline": "Տպագրություն և դիզայն",
     "instagram": "https://www.instagram.com/design_print__/",
     "instagramDm": "https://ig.me/m/design_print__",
-    "phone": "",
-    "currency": "֏"
+    "phone": "041-57-25-31 ",
+    "currency": "֏",
+    "orderEmail": "marikyangohar02@gmail.com"
   },
   "products": [],
   "paymentMethods": [
     {
       "id": "cash",
       "name": "Կանխիկ ստանալուց հետո",
-      "note": "Նոր Հաճն Չարենցի 13",
+      "note": "Ք.Նոր Հաճն Չարենցի 13",
       "enabled": true
     },
     {
