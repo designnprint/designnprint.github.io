@@ -30,16 +30,53 @@
     }
   ],
   "paymentMethods": [
-    { "id": "cash", "name": "Կանխիկ ստանալուց հետո", "note": "", "enabled": true },
-    { "id": "card", "name": "Քարտային փոխանցում", "note": "Քարտի համարը կուղարկենք Instagram-ով", "enabled": true },
-    { "id": "idram", "name": "Idram / Telcell", "note": "", "enabled": false }
+    {
+      "id": "cash",
+      "name": "Կանխիկ ստանալուց հետո",
+      "note": "Նոր Հաճն Չարենցի 13",
+      "enabled": true
+    },
+    {
+      "id": "card",
+      "name": "Քարտային փոխանցում",
+      "note": "",
+      "enabled": false
+    },
+    {
+      "id": "idram",
+      "name": "Idram / Telcell",
+      "note": "",
+      "enabled": false
+    }
   ],
   "deliveryOptions": [
-    { "id": "pickup", "name": "Տեղում վերցնել", "price": 0, "note": "", "enabled": true },
-    { "id": "yerevan", "name": "Առաքում Երևանում", "price": 1000, "note": "1–2 օրում", "enabled": true },
-    { "id": "regions", "name": "Առաքում մարզեր", "price": 1500, "note": "2–4 օրում", "enabled": true }
+    {
+      "id": "pickup",
+      "name": "Տեղում վերցնել",
+      "price": 0,
+      "note": "",
+      "enabled": true
+    },
+    {
+      "id": "yerevan",
+      "name": "Առաքում Հայփոստով",
+      "price": 1000,
+      "note": "1-3 օր",
+      "enabled": true
+    },
+    {
+      "id": "regions",
+      "name": "Առաքում մարզեր",
+      "price": 1500,
+      "note": "2–4 օրում",
+      "enabled": false
+    }
   ],
   "discounts": [
-    { "code": "WELCOME10", "percent": 10, "active": true }
+    {
+      "code": "WELCOME10",
+      "percent": 10,
+      "active": false
+    }
   ]
 }
