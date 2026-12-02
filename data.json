@@ -7,28 +7,7 @@
     "phone": "",
     "currency": "֏"
   },
-  "products": [
-    {
-      "id": "p1",
-      "name": "Այցեքարտեր (100 հատ)",
-      "description": "Երկկողմանի, 350գ թուղթ",
-      "price": 4000,
-      "discountPercent": 0,
-      "category": "Այցեքարտեր",
-      "image": "",
-      "inStock": true
-    },
-    {
-      "id": "p2",
-      "name": "Սթիքերներ",
-      "description": "Կտրված ձևով, ջրակայուն",
-      "price": 2500,
-      "discountPercent": 10,
-      "category": "Սթիքերներ",
-      "image": "",
-      "inStock": true
-    }
-  ],
+  "products": [],
   "paymentMethods": [
     {
       "id": "cash",
