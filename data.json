@@ -7,7 +7,18 @@
     "phone": "",
     "currency": "֏"
   },
-  "products": [],
+  "products": [
+    {
+      "id": "p1796217171696",
+      "name": "Նոր ապրանք",
+      "description": "",
+      "price": 10,
+      "discountPercent": 0,
+      "category": "",
+      "image": "images/1796217191563.jpg",
+      "inStock": true
+    }
+  ],
   "paymentMethods": [
     {
       "id": "cash",
