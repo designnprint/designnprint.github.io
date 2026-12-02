@@ -45,10 +45,10 @@
     },
     {
       "id": "regions",
-      "name": "Առաքում մարզեր",
-      "price": 1500,
-      "note": "2–4 օրում",
-      "enabled": false
+      "name": "Առաքում yandex",
+      "price": 0,
+      "note": "ըստ հասցեի",
+      "enabled": true
     }
   ],
   "discounts": [
