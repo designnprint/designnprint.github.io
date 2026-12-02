@@ -8,7 +8,18 @@
     "currency": "֏",
     "orderEmail": "marikyangohar02@gmail.com"
   },
-  "products": [],
+  "products": [
+    {
+      "id": "p1796222995709",
+      "name": "Secret Santa-ի թղթեր",
+      "description": "խաղաթղթեր Secret Santa ի համար",
+      "price": 200,
+      "discountPercent": 0,
+      "category": "խաղաթղթեր",
+      "image": "images/1796223000042.jpg",
+      "inStock": true
+    }
+  ],
   "paymentMethods": [
     {
       "id": "cash",
