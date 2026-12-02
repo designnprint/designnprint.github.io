@@ -141,6 +141,7 @@ function vSettings(){
     <label>Նկարագրություն</label>${inp("settings.tagline",s.tagline)}
     <label>Instagram հղում</label>${inp("settings.instagram",s.instagram)}
     <label>Instagram DM հղում (պատվերների համար)</label>${inp("settings.instagramDm",s.instagramDm)}
+    <label>Email՝ պատվերներն ստանալու համար</label>${inp("settings.orderEmail",s.orderEmail||"","text","you@gmail.com")}
     <label>Հեռախոս</label>${inp("settings.phone",s.phone)}
     <label>Արժույթ</label>${inp("settings.currency",s.currency)}</div>`;
 }

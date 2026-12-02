@@ -22,6 +22,7 @@ function init(){
   const dl=D.deliveryOptions.filter(x=>x.enabled), pm=D.paymentMethods.filter(x=>x.enabled);
   $("#delivery").innerHTML=dl.map(x=>`<option value="${esc(x.id)}">${esc(x.name)} — ${x.price?money(x.price):"անվճար"}</option>`).join("");
   $("#payment").innerHTML=pm.map(x=>`<option value="${esc(x.id)}">${esc(x.name)}</option>`).join("");
+  if((s.orderEmail||"").trim())$("#orderHint").textContent="Պատվերը կուղարկվի անմիջապես մեզ։ Մենք կկապվենք ձեզ հետ։";
   renderCats();renderGrid();renderCart();
 }
 function renderCats(){
@@ -93,8 +94,20 @@ $("#sendOrder").onclick=()=>{
     `Ընդամենը՝ ${money(c.total)}`,"",
     `Անուն՝ ${name}`,`Հեռ.՝ ${phone}`,`Հասցե՝ ${$("#cAddr").value}`,
     $("#cNote").value?`Մեկնաբ.՝ ${$("#cNote").value}`:""].filter(x=>x!==null).join("\n");
-  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(()=>{prompt("Պատճենեք պատվերը",t)}).finally(()=>{
+  const viaIg=()=>(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(()=>{prompt("Պատճենեք պատվերը",t)}).finally(()=>{
     window.open(D.settings.instagramDm||D.settings.instagram,"_blank");
   });
+  const em=(D.settings.orderEmail||"").trim();
+  if(!em){viaIg();return}
+  const btn=$("#sendOrder");btn.disabled=true;btn.textContent="Ուղարկում եմ...";
+  fetch("https://formsubmit.co/ajax/"+encodeURIComponent(em),{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
+    body:JSON.stringify({_subject:"Նոր պատվեր — "+name,name:name,phone:phone,message:t,_template:"box"})})
+  .then(r=>r.json()).then(j=>{
+    if(j.success===false||j.success==="false")throw new Error("fail");
+    cart={};save();renderCart();close();
+    alert("Շնորհակալություն, պատվերն ուղարկվեց։ Շուտով կկապվենք ձեզ հետ։");
+  })
+  .catch(()=>{alert("Չհաջողվեց ուղարկել email-ով, պատվերը կուղարկենք Instagram-ով");viaIg()})
+  .finally(()=>{btn.disabled=false;btn.textContent="Ուղարկել պատվերը"});
 };
 })();
