@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ադմին — design_print__</title>
+<link rel="icon" href="logo.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="logo.jpg" alt="logo"><h1>Ադմին<small>design_print__</small></h1>
+  <a class="btn ghost" href="index.html">← Կայք</a>
+</header>
+<div class="wrap">
+  <div id="login" class="panel" style="display:none">
+    <h2 style="margin-top:0">Մուտք</h2>
+    <label>Գաղտնաբառ</label>
+    <input id="pw" type="password" autocomplete="current-password">
+    <button class="btn" id="loginBtn" style="margin-top:10px">Մուտք</button>
+    <div id="loginMsg"></div>
+    <p class="muted"><a href="#" id="toSetup">Մոռացե՞լ եք գաղտնաբառը / նոր տեղադրում</a></p>
+  </div>
+
+  <div id="setup" class="panel">
+    <h2 style="margin-top:0">Առաջին տեղադրում</h2>
+    <p class="muted">Միայն մեկ անգամ։ Token-ը կգաղտնագրվի ձեր գաղտնաբառով, հետո բավական կլինի միայն գաղտնաբառը։</p>
+    <label>GitHub token (Contents: Read and write)</label>
+    <input id="token" type="password" placeholder="github_pat_... կամ ghp_...">
+    <div class="two">
+      <div><label>Repository (owner/repo)</label><input id="repo" placeholder="username/design_print"></div>
+      <div><label>Branch</label><input id="branch" value="main"></div>
+    </div>
+    <label>Նոր գաղտնաբառ (առնվազն 10 նիշ, երկար և եզակի)</label>
+    <input id="pw1" type="password" autocomplete="new-password">
+    <button class="btn" id="setupBtn" style="margin-top:10px">Պահպանել և մտնել</button>
+    <div id="setupMsg"></div>
+  </div>
+
+  <div id="app" style="display:none">
+    <div class="row"><span class="grow muted" id="who"></span><button class="btn ghost" id="logout" style="color:var(--dark)">Ելք</button></div>
+    <div class="tabs" id="tabs"></div>
+    <div id="view"></div>
+    <div class="panel" style="position:sticky;bottom:8px">
+      <button class="btn" id="saveBtn" style="width:100%">💾 Պահպանել փոփոխությունները</button>
+      <div id="saveMsg"></div>
+    </div>
+  </div>
+</div>
+<script src="admin.js?v=5"></script>
+</body>
+</html>
